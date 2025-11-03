@@ -1,0 +1,36 @@
+.info-section {
+  background-color: #4f4f4f;
+  padding: 100px 0;
+
+  .info {
+    display: flex;
+    justify-content: space-between;
+
+    &__info-box {
+      max-width: 380px;
+
+      img {
+        display: block;
+        margin: 0 auto;
+      }
+
+      h3 {
+        font-family: Roboto;
+        font-weight: 900;
+        font-size: 20px;
+        line-height: 100%;
+        color: #f2f2f2;
+        padding: 15px 0;
+        text-align: center;
+      }
+
+      p {
+        font-family: Roboto;
+        font-weight: 400;
+        font-size: 14px;
+        line-height: 140%;
+        color: #f2f2f2;
+      }
+    }
+  }
+}

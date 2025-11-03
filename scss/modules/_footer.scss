@@ -1,0 +1,193 @@
+.footer {
+  background-color: #2d2d2d;
+  color: #fefefe;
+  padding: 100px 0 40px;
+
+  .footer__top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 60px;
+  }
+
+  .footer__contact {
+    width: 380px;
+
+    img {
+      margin-bottom: 25px;
+    }
+
+    h3 {
+      font-family: Roboto;
+      font-weight: 900;
+      font-size: 20px;
+      color: #fefefe;
+      margin-bottom: 20px;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+
+      input,
+      textarea {
+        background: transparent;
+        border: none;
+        border-bottom: 1px solid #888;
+        color: #fff;
+        font-size: 14px;
+        padding: 8px 0;
+        outline: none;
+        font-family: Roboto;
+        font-family: Roboto;
+        font-weight: 400;
+        line-height: 100%;
+        letter-spacing: 0%;
+
+        &::placeholder {
+          color: #bbb;
+        }
+      }
+
+      textarea {
+        border: 1px solid #888;
+        height: 124px;
+        border-radius: 2px;
+        padding: 10px;
+        font-family: Roboto;
+        font-weight: 400;
+        font-size: 12px;
+        line-height: 100%;
+        letter-spacing: 0%;
+      }
+
+      .footer__checkbox {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        font-size: 12px;
+        color: #ccc;
+        font-family: Roboto;
+        font-weight: 400;
+        font-size: 12px;
+        line-height: 100%;
+        letter-spacing: 0%;
+      }
+
+      button {
+        align-self: flex-end;
+        font-family: Roboto;
+        font-weight: 700;
+        font-size: 14px;
+        color: #fff;
+        background: none;
+        border: none;
+        cursor: pointer;
+        text-transform: uppercase;
+        position: relative;
+
+        &::after {
+          content: "→";
+          margin-left: 5px;
+          color: #00d0d0;
+        }
+
+        &:hover {
+          color: #00d0d0;
+        }
+      }
+    }
+  }
+
+  .footer__center {
+    text-align: right;
+
+    nav {
+      display: flex;
+      gap: 40px;
+      margin-bottom: 30px;
+
+      a {
+        color: #fff;
+        text-decoration: none;
+        font-weight: 500;
+        transition: color 0.3s;
+        font-family: Roboto;
+        font-weight: 500;
+        font-size: 16px;
+        line-height: 100%;
+        letter-spacing: 0%;
+
+        &:hover {
+          color: #00d0d0;
+        }
+      }
+    }
+
+    .footer__info {
+      text-align: start;
+      h4 {
+        font-family: Roboto;
+        font-weight: 700;
+        font-size: 14px;
+        line-height: 100%;
+        letter-spacing: 0%;
+        text-transform: uppercase;
+        padding-bottom: 35px;
+        padding-top: 74px;
+      }
+
+      p {
+        font-family: Roboto;
+        font-weight: 400;
+        font-size: 14px;
+        line-height: 100%;
+        letter-spacing: 0%;
+      }
+
+      .footer__socials {
+        margin-top: 15px;
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        padding-top: 20px;
+      }
+    }
+  }
+
+  .footer__right {
+    display: flex;
+    align-items: flex-start;
+
+    .footer__donate {
+      font-family: Roboto;
+      font-weight: 900;
+      font-size: 14px;
+      text-transform: uppercase;
+      color: #fff;
+      padding: 12px 25px;
+      border: none;
+      border-radius: 3px;
+      cursor: pointer;
+      background: linear-gradient(106.89deg, #4bd8b5 -14.32%, #49d6df 100.68%);
+      transition: 0.3s;
+      &:hover {
+        opacity: 0.9;
+      }
+    }
+  }
+
+  .footer__bottom {
+    border-top: 1px solid #555;
+    margin-top: 60px;
+    padding-top: 20px;
+    text-align: start;
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #bdbdbd;
+  }
+}

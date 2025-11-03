@@ -1,0 +1,41 @@
+.hero {
+  background-image: url(../../image/hero-icon.jpg);
+  background-size: cover;
+}
+
+.hero-content {
+  padding: 106px 0 434px 120px;
+
+  h1 {
+    font-family: Roboto;
+    font-weight: 900;
+    font-size: 89px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #fefefe;
+    padding-bottom: 55px;
+  }
+
+  button {
+    font-family: Roboto;
+    font-weight: 900;
+    font-size: 18px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    text-transform: uppercase;
+    color: #ffffff;
+    border-radius: 3px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    cursor: pointer;
+    padding: 11px 39px;
+    background: linear-gradient(106.89deg, #4bd8b5 -14.32%, #49d6df 100.68%);
+    border: none;
+    outline: none;
+    &:hover {
+      opacity: 0.85;
+    }
+  }
+}

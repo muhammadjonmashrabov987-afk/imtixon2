@@ -1,0 +1,46 @@
+.pets-section {
+  padding: 100px 0 139px 0;
+
+  h2 {
+    font-family: Roboto;
+    font-weight: 900;
+    font-size: 48px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    color: #fefefe;
+  }
+  div {
+    display: flex;
+    justify-content: space-between;
+    padding-top: 35px;
+
+    img {
+      object-fit: cover;
+      border-radius: 5px;
+    }
+  }
+  button {
+    display: block;
+    font-family: Roboto;
+    font-weight: 900;
+    font-size: 18px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    cursor: pointer;
+    text-align: center;
+    text-transform: uppercase;
+    padding: 9px 20px 9px 15px;
+    border-radius: 3px;
+    background: linear-gradient(#4bd8b5 -14.32%, #49d6df 100.68%);
+    color: #ffffff;
+    outline: none;
+    border: none;
+    margin: 70px auto 0;
+    justify-content: center;
+    
+    &:hover {
+      opacity: 0.85;
+    }
+  }
+}

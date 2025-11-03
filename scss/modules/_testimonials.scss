@@ -1,0 +1,83 @@
+.testimonials {
+  background-color: #2f2f2f;
+  padding: 100px 0;
+
+  h2 {
+    font-family: Roboto;
+    font-weight: 900;
+    font-size: 48px;
+    text-align: center;
+    color: #fefefe;
+    margin-bottom: 60px;
+  }
+
+  &__wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 40px;
+    max-width: 900px;
+    margin: 0 auto;
+
+    div {
+      background-color: #3b3b3b;
+      border-radius: 10px;
+      padding: 40px 30px;
+      text-align: center;
+      width: 100%;
+      max-width: 400px;
+      position: relative;
+      transition: transform 0.3s ease;
+
+      &:hover {
+        transform: translateY(-5px);
+      }
+
+      img {
+        width: 68px;
+        height: 68px;
+        border-radius: 50%;
+        object-fit: cover;
+        display: block;
+        margin: 0 auto 15px;
+      }
+
+      strong {
+        display: block;
+        font-family: Roboto;
+        font-weight: 700;
+        font-size: 18px;
+        color: #fff;
+        margin-bottom: 12px;
+      }
+
+      p {
+        font-family: Roboto;
+        font-weight: 400;
+        font-size: 14px;
+        line-height: 150%;
+        color: #dcdcdc;
+      }
+    }
+  }
+
+  button {
+    display: block;
+    font-family: Roboto;
+    font-weight: 900;
+    font-size: 18px;
+    text-transform: uppercase;
+    color: #fff;
+    background: linear-gradient(106.89deg, #4bd8b5 -14.32%, #49d6df 100.68%);
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+    margin: 60px auto 0;
+    padding: 14px 40px;
+    transition: opacity 0.3s ease;
+
+    &:hover {
+      opacity: 0.85;
+    }
+  }
+}
